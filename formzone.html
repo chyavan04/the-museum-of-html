@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormZone</title>
+    <link rel="icon" type="image/png" href="./logo.png">
+</head>
+<body>
+     <nav>
+        <img src="./logo.png" alt="Html Museum" width="80px" height="70px">
+      <big>
+        <a href="./index.html">Home</a>&nbsp;&nbsp;
+       
+        <a href="./room of text and semantics.html">Text and Semantic </a>&nbsp;&nbsp;
+        
+       
+        <a href="./tableroom.html">Table Room</a>&nbsp;&nbsp;
+       
+        <a href="./mediahall.html">Media Hall</a>
+      </big>
+    </nav>
+    <br>
+    <img src="form zone.png" alt="it a form" width="1900px" height="900px">
+    <h4>It is about Form</h4>
+    <p>These are the tags used to take imputs from the user in the Html</p>
+    <p>This is how to write a form tag &lt;form&gt;&nbsp;&lt;/form&gt; it displays forms in the Html website</p>
+    <h4>This is the structure of a form and its tags</h4>
+  <details>
+    <summary>Form tags </summary> 
+   <ul>
+    <li><p>to create form &lt;form&gt;&nbsp;&lt;/form&gt;</p></li>
+    <li><p>to take user input &lt;input&gt; (like text, number, email, etc.)</p></li>
+    <li><p>to create multi-line input &lt;textarea&gt;&nbsp;&lt;/textarea&gt;</p></li>
+    <li><p>to create dropdown &lt;select&gt;&nbsp;&lt;/select&gt;</p></li>
+    <li><p>to add options in dropdown &lt;option&gt;&nbsp;&lt;/option&gt;</p></li>
+    <li><p>to group form elements &lt;fieldset&gt;&nbsp;&lt;/fieldset&gt;</p></li>
+    <li><p>to give title inside fieldset &lt;legend&gt;&nbsp;&lt;/legend&gt;</p></li>
+    <li><p>to give name to input &lt;label&gt;&nbsp;&lt;/label&gt;</p></li>
+    <li><p>to create button &lt;button&gt;&nbsp;&lt;/button&gt;</p></li>
+    <li><p>to show suggestions &lt;datalist&gt;&nbsp;&lt;/datalist&gt;</p></li>
+    <li><p>to show result or output &lt;output&gt;&nbsp;&lt;/output&gt;</p></li>
+    <li><p>to show progress bar &lt;progress&gt;&nbsp;&lt;/progress&gt;</p></li>
+    <li><p>to show value range &lt;meter&gt;&nbsp;&lt;/meter&gt;</p></li>
+   </ul>
+  </details>
+  <h3>Basic Application Form Example</h3>
+
+<form>
+  <fieldset>
+    <legend>Personal Information</legend>
+    
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+    
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+    
+    <label for="bio">About You:</label><br>
+    <textarea id="bio" name="bio" rows="4" cols="30" placeholder="Write something about yourself"></textarea><br><br>
+    
+    <label for="gender">Gender:</label><br>
+    <select id="gender" name="gender">
+      <option value="">Select Gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select><br><br>
+    
+  </fieldset>
+  
+  <fieldset>
+    <legend>Skills</legend>
+    
+    <label for="skill">Choose your skill:</label><br>
+    <input list="skills" id="skill" name="skill" placeholder="Select or type skill">
+    <datalist id="skills">
+      <option value="HTML">
+      <option value="CSS">
+      <option value="JavaScript">
+      <option value="Python">
+    </datalist><br><br>
+    
+    <label for="experience">Experience (years):</label><br>
+    <input type="number" id="experience" name="experience" min="0" max="50"><br><br>
+    
+    <label for="progress">Application Progress:</label><br>
+    <progress id="progress" value="60" max="100"></progress><br><br>
+    
+    <label for="score">Skill Score:</label><br>
+    <meter id="score" value="7" min="0" max="10">7 out of 10</meter><br><br>
+  </fieldset>
+  
+  <output name="result" for="name email skill">Your form is ready to submit</output><br><br>
+  
+  <button type="submit">Submit</button>
+</form>
+ 
+  
+</body>
+</html>
